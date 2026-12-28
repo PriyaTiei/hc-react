@@ -1,0 +1,484 @@
+/* Copied from admin.html, used only by this screen */
+.adm p.sub {
+            color: #a5bad3;
+            margin: 7px 0 20px
+        }
+.adm .badge {
+            color: #8ce0bd;
+            background: #1c3b52;
+            border: 1px solid #2e657d;
+            border-radius: 20px;
+            padding: 9px 14px;
+            font-size: 13px
+        }
+.adm .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap
+        }
+.adm .panel {
+            background: #1a2e46;
+            border: 1px solid #30465f;
+            border-radius: 16px;
+            padding: 20px;
+            margin-top: 20px
+        }
+.adm .modes {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(140px, 1fr));
+            gap: 12px
+        }
+.adm .mode {
+            border: 1px solid #53708c;
+            border-radius: 12px;
+            padding: 17px 12px;
+            color: white;
+            font-size: 16px;
+            font-weight: 650;
+            cursor: pointer;
+            background: #294965
+        }
+.adm .mode[data-mode="editActual"] {
+            background: #205c53
+        }
+.adm .mode[data-mode="deletePlan"] {
+            background: #765028
+        }
+.adm .mode[data-mode="deleteActual"] {
+            background: #79383e
+        }
+.adm .mode.active {
+            outline: 3px solid #b4ddff;
+            outline-offset: 2px
+        }
+.adm .filters {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(120px, 1fr));
+            gap: 12px
+        }
+.adm .filters label, .adm .batch label {
+            display: block;
+            color: #b7c8db;
+            font-size: 13px;
+            margin-bottom: 6px
+        }
+.adm input, .adm select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #56718e;
+            border-radius: 8px;
+            background: #263e58;
+            color: #fff;
+            font: inherit
+        }
+.adm input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            accent-color: #2895df;
+            cursor: pointer
+        }
+.adm .actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0
+        }
+.adm .btn {
+            border: 0;
+            border-radius: 8px;
+            background: #1676c3;
+            color: #fff;
+            padding: 11px 16px;
+            cursor: pointer;
+            font: inherit
+        }
+.adm .btn:disabled {
+            opacity: .45;
+            cursor: not-allowed
+        }
+.adm .btn.danger {
+            background: #b94a50
+        }
+.adm .btn.secondary {
+            background: #345674
+        }
+.adm .btn.small {
+            padding: 6px 10px;
+            font-size: 12px
+        }
+.adm .muted {
+            color: #b5c8df;
+            font-size: 13px
+        }
+.adm .tablewrap {
+            max-height: 520px;
+            overflow: auto;
+            border: 1px solid #405671;
+            border-radius: 10px
+        }
+.adm table {
+            border-collapse: separate;
+            border-spacing: 0;
+            width: max-content;
+            min-width: 100%;
+            font-size: 13px
+        }
+.adm th, .adm td {
+            border-bottom: 1px solid #344d66;
+            padding: 10px 12px;
+            text-align: left;
+            white-space: nowrap;
+            max-width: 320px;
+            overflow: hidden;
+            text-overflow: ellipsis
+        }
+.adm th {
+            position: sticky;
+            top: 0;
+            background: #263e58;
+            color: #c3dbf3;
+            z-index: 2
+        }
+.adm td:first-child, .adm th:first-child {
+            position: sticky;
+            left: 0;
+            background: #263e58;
+            z-index: 3
+        }
+.adm tbody tr:hover td {
+            background: #24435f
+        }
+.adm tbody tr:hover td:first-child {
+            background: #24435f
+        }
+.adm .batch {
+            display: grid;
+            grid-template-columns: minmax(160px, 1fr) minmax(180px, 2fr) auto;
+            align-items: end;
+            gap: 12px;
+            margin: 14px 0
+        }
+.adm .hidden, .adm [hidden] {
+            display: none !important
+        }
+.adm .notice {
+            margin: 12px 0;
+            color: #d4e4f5;
+            font-size: 14px;
+            min-height: 20px
+        }
+.adm .notice.error {
+            color: #ffaaaa
+        }
+.adm .notice.ok {
+            color: #8ce0bd
+        }
+.adm .historybar {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+.adm .historybar button.active {
+            background: #1676c3
+        }
+.adm .pagination {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-end;
+            margin: 12px 0
+        }
+.adm .pagination button {
+            padding: 7px 12px
+        }
+.adm .modalwrap {
+            position: fixed;
+            inset: 0;
+            background: #000b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 20;
+            padding: 15px
+        }
+.adm .modal {
+            background: #1a2e46;
+            border: 1px solid #6684a3;
+            border-radius: 14px;
+            padding: 20px;
+            width: min(700px, 100%);
+            max-height: 90vh;
+            overflow: auto
+        }
+.adm .modal h3 {
+            margin-top: 0
+        }
+.adm .formgrid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px
+        }
+.adm .modalactions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 18px
+        }
+.adm .warn {
+            color: #ffd39d
+        }
+.adm .count {
+            font-variant-numeric: tabular-nums
+        }
+@media(max-width:1100px) {
+.adm .filters {
+                grid-template-columns: repeat(3, minmax(0, 1fr))
+            }
+}
+@media(max-width:720px) {
+.adm .modes, .adm .filters, .adm .formgrid {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+.adm .batch {
+                grid-template-columns: 1fr
+            }
+.adm .panel {
+                padding: 14px
+            }
+}
+@media(max-width:400px) {
+.adm .modes, .adm .filters, .adm .formgrid {
+                grid-template-columns: 1fr
+            }
+}
+.adm .page-scroll {
+            flex: 1;
+            min-height: 0;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 14px 24px 26px 0;
+            scrollbar-gutter: stable
+        }
+.adm .page-header {
+            flex: none;
+            flex-wrap: nowrap;
+            padding: 18px 24px 18px 0;
+            border-bottom: 1px solid #30465f
+        }
+.adm .page-header p.sub {
+            margin: 5px 0 0
+        }
+.adm .header-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #1768aa;
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            margin-right: 10px
+        }
+.adm .page-header .meta {
+            font-size: 12px;
+            color: #b7c8db;
+            line-height: 1.8;
+            white-space: nowrap
+        }
+.adm .page-header .banner {
+            width: 190px;
+            max-width: 20%;
+            padding: 3px;
+            border-radius: 14px;
+            background: linear-gradient(120deg, #1a4169, #e9bf47, #122b48)
+        }
+.adm .page-header .banner img {
+            display: block;
+            width: 100%;
+            border-radius: 11px
+        }
+.admin-tabs {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+.admin-tab {
+            background: #1a2e46;
+            color: #bed0e7;
+            border: 1px solid #3c5873;
+            border-radius: 11px;
+            padding: 11px 20px;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer
+        }
+.admin-tab:hover {
+            background: #243f5c
+        }
+.admin-tab.active {
+            background: #1768aa;
+            color: #fff;
+            border-color: #4aa3ea
+        }
+.adm .upload-frame {
+            display: block;
+            width: 100%;
+            height: calc(100vh - 230px);
+            min-height: 520px;
+            margin-top: 18px;
+            border: 0;
+            background: #101c2d
+        }
+.adm .user-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 14px
+        }
+.adm .user-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+.adm .users-wrap {
+            max-height: calc(100vh - 340px);
+            min-height: 220px
+        }
+.adm .ustatus {
+            display: inline-block;
+            border-radius: 14px;
+            padding: 3px 10px;
+            font-size: 12px;
+            font-weight: 600
+        }
+.adm .ustatus.active {
+            background: #264c43;
+            color: #8ce0b9
+        }
+.adm .ustatus.inactive {
+            background: #4a3a2c;
+            color: #ffcf9a
+        }
+.adm .pass-row {
+            display: flex;
+            gap: 8px
+        }
+.adm .pass-row input {
+            flex: 1;
+            min-width: 0
+        }
+.adm #userModalWrap label {
+            display: block;
+            font-size: 13px;
+            color: #c3d4e7;
+            margin-bottom: 6px
+        }
+.adm .thwrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px
+        }
+.adm .colfilter {
+            background: transparent;
+            border: 1px solid transparent;
+            color: #9fc4ec;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11px;
+            padding: 1px 5px;
+            line-height: 1.3
+        }
+.adm .colfilter:hover {
+            background: #34506d
+        }
+.adm .colfilter.active {
+            background: #1768aa;
+            color: #fff;
+            border-color: #73bfff
+        }
+.adm .filter-menu {
+            position: fixed;
+            z-index: 1000;
+            width: 260px;
+            background: #152a40;
+            border: 1px solid #50708d;
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .55);
+            font-size: 13px;
+            color: #eaf1fa
+        }
+.adm .filter-menu input[type=search] {
+            margin-bottom: 8px
+        }
+.adm .filter-menu input[type=checkbox] {
+            flex: none
+        }
+.adm .filter-all, .adm .filter-list label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 2px;
+            cursor: pointer;
+            white-space: normal;
+            text-align: left;
+            font-size: 13px;
+            color: #eaf1fa;
+            margin: 0
+        }
+.adm .filter-all {
+            margin-bottom: 6px;
+            font-weight: 600
+        }
+.adm .filter-list {
+            max-height: 220px;
+            overflow: auto;
+            border: 1px solid #3e5975;
+            border-radius: 8px;
+            padding: 4px 6px;
+            background: #1a2e46
+        }
+.adm .filter-none {
+            padding: 8px;
+            color: #b9cfe5
+        }
+.adm .filter-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: 9px
+        }
+@media(max-width:720px) {
+.adm .page-scroll {
+                overflow: visible;
+                padding: 0 0 18px
+            }
+.adm .page-header {
+                flex-wrap: wrap
+            }
+.adm .page-header .banner {
+                display: none
+            }
+}
+.adm { min-width: 0; color: #ecf4ff; font-family: Segoe UI, Arial, sans-serif; padding: 0 20px 20px; }
+.adm * { box-sizing: border-box; }
+.adm-head { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px 0; margin-bottom: 14px; border-bottom: 1px solid #30465f; }
+.adm-head h1 { margin: 0; font-size: 29px; }
+.adm-head p { color: #9fb3cc; margin: 6px 0 0; }
+.adm-icon { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 12px; background: #1768aa; margin-right: 10px; }
+.adm-meta { font-size: 12px; color: #b7c8db; line-height: 1.8; }
+.adm-badge { background: #1c3b52; border: 1px solid #2e657d; color: #92e3c3; border-radius: 20px; padding: 9px 14px; font-size: 13px; }
+.adm-banner { width: 190px; max-width: 20%; padding: 3px; border-radius: 14px; background: linear-gradient(120deg, #1a4169, #e9bf47, #122b48); }
+.adm-banner img { display: block; width: 100%; border-radius: 11px; }
+.adm .filter-menu { position: fixed; }
+.adm .menu-access { border: 1px solid #3c5873; border-radius: 10px; margin: 14px 0 0; padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 14px; }
+.adm .menu-access label { display: flex; align-items: center; gap: 6px; margin: 0; }
+.adm .menu-access input { width: auto; }
+.app-shell > main:has(> .adm) { padding: 0 !important; }
+.adm #usersTable th.tick, .adm #usersTable td.tick { text-align: center; }
+.adm #usersTable td.tick input { width: 18px; height: 18px; }

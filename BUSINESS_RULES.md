@@ -1,0 +1,11 @@
+# Business rules
+- Login: locks for 5 minutes after 5 wrong tries; session 10 hours; user must be Active.
+- Menus: ticked per user. Admin has all menus and is the only one who can change data. One active Admin must remain.
+- Employee type from Designation: TRAINEE; TYPE-3/TYPE3; AE, TL, AE/TL, TL/AE = AE/TL; else Other.
+- Plan used: latest Effective Date on or before the chosen date, per department and type.
+- Variance = actual (departments with a plan) minus plan.
+- Relieving: Leaving Date after the As-On Date and within the chosen days. Bank: Backup = Yes.
+- Actual upload: same or older date rejected; missing employees get Actual Leaving Date = day before.
+- Plan upload: Ideal or Budgeted; whole numbers from 0; duplicates rejected.
+- MP Budget: quantities 0 to 1,000,000; units HC = NOS, HW = MANDAYS, OT = MANHOUR.
+- Vol x Budget: latest revision per Division, Type and UOM; UOMs are added as NOS-equivalent.

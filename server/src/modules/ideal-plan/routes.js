@@ -1,0 +1,14 @@
+const router = require('express').Router();
+const c = require('./controller');
+const { needMenu, needAdmin } = require('../../shared/middleware/authMiddleware');
+const view = needMenu('ideal-plan');
+router.get('/plans', view, c.plans);
+router.get('/plans/history', view, c.planHistory);
+router.post('/plans/upload', needAdmin, c.uploadPlans);
+router.post('/plans/save', needAdmin, c.savePlan);
+router.post('/plans/delete', needAdmin, c.deletePlans);
+router.get('/volumes', view, c.volumes);
+router.get('/volumes/history', view, c.volumeHistory);
+router.post('/volumes/save', needAdmin, c.saveVolumes);
+router.post('/volumes/delete', needAdmin, c.deleteVolume);
+module.exports = router;

@@ -1,0 +1,176 @@
+/* Copied from dashboard_fixed.html */
+:root {
+            font-family: Segoe UI, Arial, sans-serif;
+            color: #eaf1fa;
+            background: #101c2d
+        }
+* {
+            box-sizing: border-box
+        }
+body {
+            margin: 0
+        }
+aside {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    background: #14253a;
+    padding: 24px 15px;
+    border-right: 1px solid #30445d
+}
+aside h2 {
+            font-size: 19px;
+            margin: 0 8px 32px;
+            color: white
+        }
+nav a {
+            display: block;
+            padding: 13px 8px;
+            font-size: 15px;
+            color: #bacbe0;
+            text-decoration: none;
+            border-radius: 9px;
+            margin: 6px 0
+        }
+nav a.active,
+        nav a:hover {
+            background: #1768aa;
+            color: white
+        }
+@media(max-width:1000px) {
+aside {
+                width: 130px
+            }
+}
+@media(max-width:650px) {
+aside {
+                width: auto;
+                padding: 12px
+            }
+aside h2 {
+                margin: 5px 8px
+            }
+nav {
+                display: flex;
+                overflow: auto
+            }
+nav a {
+                white-space: nowrap
+            }
+}
+.sidebar-logo {
+            display: block;
+            width: 115px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            margin: 0 auto 8px;
+        }
+.sidebar-gif {
+            margin-top: auto;
+            padding-top: 25px;
+            text-align: center;
+        }
+.sidebar-gif img {
+            display: block;
+            width: 100%;
+            max-width: 120px;
+            height: auto;
+            margin: 0 auto;
+            border-radius: 8px;
+        }
+nav .nav-group {
+            margin: 6px 0;
+        }
+nav .nav-group summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 13px 14px;
+            border-radius: 9px;
+            color: #bacbe0;
+        }
+nav .nav-group summary::-webkit-details-marker {
+            display: none;
+        }
+nav .nav-group summary::after {
+            content: " ▸";
+        }
+nav .nav-group[open] summary::after {
+            content: " ▾";
+        }
+nav .nav-group summary:hover {
+            background: #1768aa;
+            color: white;
+        }
+nav .nav-submenu {
+            margin-left: 9px;
+            padding-left: 7px;
+            border-left: 2px solid #46617e;
+        }
+nav .nav-submenu a {
+            font-size: 12px;
+            padding: 9px 7px;
+            overflow-wrap: anywhere;
+        }
+aside {
+            height: 100vh;
+            overflow-y: auto;
+        }
+nav .nav-group {
+            margin: 6px 0;
+        }
+nav .nav-group summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 13px 14px;
+            color: #bacbe0;
+            border-radius: 9px;
+        }
+nav .nav-group summary::-webkit-details-marker {
+            display: none;
+        }
+nav .nav-group summary::after {
+            content: ' ▸';
+        }
+nav .nav-group[open] summary::after {
+            content: ' ▾';
+        }
+nav .nav-group summary:hover {
+            background: #1768aa;
+            color: #fff;
+        }
+nav .nav-submenu {
+            margin-left: 9px;
+            border-left: 2px solid #46617e;
+            padding-left: 5px;
+        }
+nav .nav-submenu a {
+            font-size: 12px;
+            padding: 9px 7px;
+            overflow-wrap: anywhere;
+        }
+@media(max-width:650px) {
+aside {
+                height: auto;
+                max-height: 35vh;
+                flex-shrink: 0;
+            }
+}
+.shell>aside {
+            height: 100vh;
+            overflow-y: auto;
+            flex-shrink: 0;
+        }
+@media(max-width:650px) {
+.shell>aside {
+                height: auto;
+                max-height: 30vh;
+            }
+}
+.app-shell{display:flex;min-height:100vh}
+.app-shell>main:has(iframe){padding:0!important;display:flex;flex-direction:column}
+.app-shell>aside{flex:none}
+.app-shell>main{flex:1;padding:24px;min-width:0}
+.app-shell>aside{position:relative;z-index:2}.app-shell{background:#101c2d;color:#ecf4ff}
+.app-shell>aside{position:sticky;top:0;height:100vh;align-self:flex-start;z-index:2;box-sizing:border-box}

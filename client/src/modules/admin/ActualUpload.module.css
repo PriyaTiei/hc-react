@@ -1,0 +1,139 @@
+/* Copied from employee-upload-ready.html */
+.page { padding: 0; background: #101c2d; color: #ecf4ff; font-family: Segoe UI, Arial, sans-serif; }
+.page * { box-sizing: border-box; }
+.page h1 {
+            font-size: 30px;
+            margin: 0 0 8px
+}
+.page .subtitle {
+            color: #adc1db;
+            margin: 0 0 26px
+}
+.page .card {
+            background: #1a2e46;
+            border: 1px solid #30465f;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px
+}
+.page .card h3 {
+            margin: 0 0 18px;
+            font-size: 19px
+}
+.page .fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px
+}
+.page label {
+            display: block;
+            color: #c3d4e7;
+            margin-bottom: 10px;
+            font-size: 14px
+}
+.page input[type=date] {
+            width: 100%;
+            background: #263e58;
+            color: #fff;
+            padding: 14px;
+            border: 1px solid #7194b8;
+            border-radius: 10px
+}
+.page input[type=file] {
+            width: 100%;
+            background: #263e58;
+            color: #fff;
+            padding: 14px;
+            border: 1px dashed #7194b8;
+            border-radius: 10px
+}
+.page .hint {
+            font-size: 13px;
+            color: #a7bdd7;
+            line-height: 1.6
+}
+.page .info {
+            padding: 14px;
+            border-radius: 10px;
+            background: #203b54;
+            color: #bfe0ff;
+            font-size: 14px;
+            line-height: 1.6
+}
+.page .btn {
+            margin-top: 22px;
+            background: #1676c3;
+            color: white;
+            border: 0;
+            border-radius: 10px;
+            padding: 14px 24px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer
+}
+.page .btn:hover {
+            background: #2690e5
+}
+.page .btn:disabled {
+            opacity: .45;
+            cursor: not-allowed
+}
+.page .btn:focus-visible, .page input:focus-visible {
+            outline: 3px solid #8ac9ff;
+            outline-offset: 2px
+}
+.page .status {
+            margin-top: 18px;
+            border-radius: 10px;
+            padding: 14px;
+            background: #263e58;
+            color: #d4e3f5;
+            white-space: pre-line
+}
+.page .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px
+}
+.page .stat {
+            padding: 20px;
+            border-radius: 13px;
+            background: #213953;
+            border: 1px solid #38536d
+}
+.page .stat span {
+            font-size: 13px;
+            color: #afc9e4
+}
+.page .stat strong {
+            display: block;
+            font-size: 29px;
+            margin-top: 9px
+}
+.page table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 680px;
+            font-size: 13px
+}
+.page th, .page td {
+            padding: 12px;
+            border-bottom: 1px solid #36516a;
+            text-align: left
+}
+.page th {
+            background: #263e58;
+            color: #c4ddf8
+}
+.page .tablewrap {
+            overflow: auto
+}
+.page .tag {
+            display: inline-block;
+            background: #264c43;
+            color: #8ce0b9;
+            border-radius: 15px;
+            padding: 6px 12px;
+            font-size: 12px
+}
+@media(max-width:750px) { .page { padding: 18px 18px 70px; } .page .fields, .page .stats { grid-template-columns: 1fr; } }

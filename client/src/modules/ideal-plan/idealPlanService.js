@@ -1,0 +1,11 @@
+import { api } from '../../services/api.js';
+const u = '/ideal-plan';
+export const getPlans = () => api(u + '/plans');
+export const getPlanHistory = () => api(u + '/plans/history');
+export const uploadPlans = (plans, fileName) => api(u + '/plans/upload', { plans, fileName });
+export const savePlan = (row, editingKey) => api(u + '/plans/save', { row, editingKey });
+export const deletePlans = (key, allDate) => api(u + '/plans/delete', { key, allDate });
+export const getVolumes = () => api(u + '/volumes');
+export const getVolumeHistory = () => api(u + '/volumes/history');
+export const saveVolumes = body => api(u + '/volumes/save', body);
+export const deleteVolume = key => api(u + '/volumes/delete', { key });
